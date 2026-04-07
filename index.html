@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manasa | Portfolio</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="glass">
+    <h1>Manasa</h1>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button id="toggleMode">🌙</button>
+</header>
+
+
+<section class="hero">
+    <img src="images/profile.jpeg" alt="Profile" class="profile-img">
+
+    <h2 id="typing"></h2>
+
+    <p>Frontend Developer | Java | Python</p>
+
+    <a href="resume.pdf" download class="btn">Download Resume</a>
+</section>
+
+
+<section id="about" class="glass">
+    <h2>About Me</h2>
+    <p>
+        I am B.Manasa, A B.Tech 3rd year student passionate about building modern websites.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skill-box">
+        <span>Java</span>
+        <span>Python</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+        <a href="#" class="card glass">To-Do App</a>
+        <a href="#" class="card glass">Portfolio Website</a>
+        <a href="#" class="card glass">API Project</a>
+    </div>
+</section>
+
+<section id="contact" class="glass">
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Your Email">
+        <button type="submit" class="btn">Send</button>
+    </form>
+
+    <p id="msg"></p>
+
+    <p>📧 banothmanasa02@gmail.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Manasa</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

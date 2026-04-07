@@ -1,0 +1,108 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: #0f172a;
+    color: white;
+    text-align: center;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: rgba(255,255,255,0.1);
+}
+
+nav a {
+    margin: 0 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.hero {
+    padding: 50px;
+    margin-top: 20px; /* Added spacing */
+}
+
+.profile-img {
+    width: 200px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    transition: 0.3s;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5); /* Added shadow */
+}
+
+.profile-img:hover {
+    transform: scale(1.1);
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #22c55e;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #16a34a;
+    transform: scale(1.05);
+}
+
+.skill-box span {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px;
+    background: #1e293b;
+    border-radius: 5px;
+}
+
+.projects {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    padding: 20px;
+    background: #1e293b;
+    border-radius: 10px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+#contact input {
+    margin: 10px;
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+}
+
+footer {
+    margin-top: 20px;
+}
+
+
+@media (max-width: 600px) {
+    .projects {
+        flex-direction: column;
+    }
+
+    header {
+        flex-direction: column;
+    }
+}
